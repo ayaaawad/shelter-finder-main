@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f7f3ea;
+  --surface: #fffdf8;
+  --ink: #23313a;
+  --muted-ink: #516069;
+  --brand: #2f6f86;
+  --accent: #b55f3d;
+  --warm: #f2dfbf;
+  --cool: #d7e8f2;
+  --border: #ddd0ba;
+}
+
+@theme inline {
+  --font-sans: var(--font-body);
+  --font-heading: var(--font-heading);
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body), sans-serif;
+}
+
+.font-heading {
+  font-family: var(--font-heading), serif;
+}
+
+.panel {
+  border: 1px solid var(--border);
+  border-radius: 1.25rem;
+  background: var(--surface);
+}
+
+.prose-read {
+  color: var(--muted-ink);
+  line-height: 1.8;
+}
+
+.prose-read p + p {
+  margin-top: 1rem;
+}
+
+.card-shadow {
+  box-shadow: 0 12px 35px rgba(45, 67, 74, 0.08);
+}
+
+input,
+textarea,
+select,
+button {
+  font: inherit;
+}
